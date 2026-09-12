@@ -1,43 +1,34 @@
 export default function Home() {
   return (
-    <>
-      <header>
-        <h1>Welcome to Simple Web Server JS</h1>
-      </header>
+      <main className="flex min-h-screen flex-col items-center justify-center p-24">
+        <div className="z-10 max-w-xl w-full text-center space-y-6">
+          <h1 className="text-4xl font-bold tracking-tight">
+            This is a Beforeprod preview
+          </h1>
 
-      <section className="hero">
-        <div>
-          <h2>Your Next.js app is running!</h2>
-          <p>This is a very simple Next.js web server.</p>
-        </div>
-      </section>
+          <span className="inline-block rounded-full border border-slate-300 bg-slate-200 px-3 py-1 text-sm font-semibold text-slate-900">
+      Next.js
+    </span>
 
-      <section className="cards">
-        <div className="card">
-          <h3>
-            Next.js <span className="arrow">&rarr;</span>
-          </h3>
-          <p>Built with Next.js 16 and TypeScript</p>
+          <h2 className="text-2xl font-semibold">
+            A Next.js app, deployed from GitHub Actions for this PR.
+          </h2>
+
+          <p className="text-lg text-gray-600">
+            Real HTTPS. Torn down when the PR closes.
+          </p>
+
+          <p className="text-base">
+            <a
+                href="https://beforeprod.com"
+                className="underline underline-offset-4 hover:text-slate-900"
+            >
+              beforeprod.com
+            </a>
+            {" · "}
+            Early access
+          </p>
         </div>
-        <div className="card">
-          <h3>
-            React <span className="arrow">&rarr;</span>
-          </h3>
-          <p>Powered by React 19</p>
-        </div>
-        <div className="card">
-          <h3>
-            TypeScript <span className="arrow">&rarr;</span>
-          </h3>
-          <p>Type-safe development</p>
-        </div>
-        <div className="card">
-          <h3>
-            Simple <span className="arrow">&rarr;</span>
-          </h3>
-          <p>Clean and minimal setup</p>
-        </div>
-      </section>
-    </>
+      </main>
   )
 }
